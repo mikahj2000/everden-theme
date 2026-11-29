@@ -27,10 +27,10 @@
   endif
 
   # Everden Black Friday: show 20% off with the regular price crossed out, only between
-  # Nov 27 00:00 and Dec 1 23:59 Central (Unix seconds below). Matches the automatic discount.
+  # Nov 27 00:00 and Dec 5 23:59 Central (Unix seconds below). Matches the automatic discount.
   assign evd_now = 'now' | date: '%s' | plus: 0
   assign evd_sale = false
-  if product_resource != blank and evd_now >= 1795759200 and evd_now <= 1796191199
+  if product_resource != blank and evd_now >= 1795759200 and evd_now <= 1796536799
     assign evd_sale = true
     if compare_at_price == blank or compare_at_price < price
       assign compare_at_price = price
@@ -133,7 +133,7 @@
       >
     {% endif %}
   {% endif %}
-  {%- if evd_sale -%}<span class="evd-bf-tag">Black Friday</span>{%- endif -%}
+  {%- if evd_sale -%}<span class="evd-bf-tag">{% if evd_now <= 1796191199 %}Black Friday{% else %}20% off{% endif %}</span>{%- endif -%}
   {%- if selected_variant.unit_price and show_unit_price %}
     {%- liquid
       if use_currency
