@@ -136,7 +136,7 @@
       "settings": {
         "enabled": true,
         "start": 1795759200,
-        "end": 1796191199,
+        "end": 1796132500,
         "items": "Black Friday: 20% off everything\n2 Kitchen Sets for $219\n3 Kitchen Sets for $299\nNo code needed\nEnds Cyber Monday",
         "link": "shopify://products/teak-kitchen-set",
         "bg": "#0E0C0B",
@@ -149,8 +149,8 @@
       "type": "everden-sale-banner",
       "settings": {
         "enabled": true,
-        "start": 1796191200,
-        "end": 1796536799,
+        "start": 1796132500,
+        "end": 1796132500,
         "items": "20% off everything, extended through Friday Dec 5\nOrder by Dec 5 for Christmas delivery\n2 Kitchen Sets for $219\n3 Kitchen Sets for $299\nFree US shipping",
         "link": "shopify://products/teak-kitchen-set",
         "bg": "#0E0C0B",
